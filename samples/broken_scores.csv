@@ -1,0 +1,7 @@
+player,level,difficulty,date
+Erlan,6,Normal,2026-12-01
+this line is broken
+Gulnar,abc,Easy,2026-12-02
+Nurlan,4,Hard,not-a-date
+Bad,Name,9,Normal,2026-12-03
+Zarina,10,Hard,2026-12-04

@@ -1,0 +1,6 @@
+# Story dialogue shown at the start of the first game.
+# Format: SPEAKER|text   (lines starting with # are comments)
+SYSTEM|Routing failure detected. The board is overheating.
+SIGNAL-7|Copy that. Plotting a route to the processor along the free traces.
+SYSTEM|WASD or arrow keys to move. Reach the chip before the cooling bar drops to zero.
+SYSTEM|Red resistors slow the signal down, blue capacitors speed it up. Good luck.

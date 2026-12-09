@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SignalMaze",
+      "request": "launch",
+      "mainClass": "signalmaze.Main",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "java",
+      "name": "SelfTest",
+      "request": "launch",
+      "mainClass": "signalmaze.model.SelfTest",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

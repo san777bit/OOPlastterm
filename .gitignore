@@ -1,0 +1,13 @@
+out/
+out-test/
+data/signalmaze.log*
+data/*.tmp
+data/*.bak
+data/settings.properties
+data/progress.properties
+data/saves/autosave.sms
+.idea/workspace.xml
+data/cloud-outbox.csv
+data/*.lock
+data/*.lck
+out-*/
